@@ -13,7 +13,7 @@
 ### 🚀 About Me
 
 - 🎓 **Education:** 4th-year Software Engineering student at Taras Shevchenko National University of Kyiv (completed Junior Bachelor degree in 2024).
-- 💻 **What I build:** Backend APIs (Node.js/NestJS), P2P networking tools (Go), and async scrapers & automation (Python).
+- 💻 **What I build:** Backend APIs (Node.js/NestJS), P2P networking & remote tools (Rust, Go), and async scrapers & automation (Python).
 - 🧪 **Engineering Discipline:** Automated testing (>90% coverage), strict typing, modular design, and CI/CD pipelines.
 - ⚡ **Current Interests:** Distributed backend systems, P2P networking, and real-time sync protocols.
 
@@ -25,7 +25,7 @@
 
 **Languages & Core**  
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,go,py,cpp" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=rust,go,ts,js,nodejs,py,cpp" alt="Languages" />
 </a>
 
 **Backend Frameworks**  
@@ -48,6 +48,18 @@
 ---
 
 ### 📌 Featured Projects
+
+#### 🔗 [natmux](https://github.com/shed-crypto/natmux)
+*Zero-config P2P remote desktop, multi-PTY terminal multiplexer, file manager & headless MCP agent toolset over encrypted QUIC.*
+- **Multiplexed Transport:** Single encrypted `iroh` QUIC connection carrying prioritized streams (`P0–P3`) for input, video, Opus audio datagrams, PTY/exec, and BLAKE3-verified file transfer.
+- **Adaptive Screen & Virtual Display:** Automatic switching between lossless `64×64` zstd tiles (`Crisp`) and 60 FPS H.264 (`Smooth`), Win32 Raw Input relative mouse, and 1-click Parsec VDD virtual monitors.
+- **CLI, GUI & AI Agents:** Unified Rust CLI + Tauri 2 / WebGL2 desktop GUI (`UA`/`EN`), remote self-upgrade with rollback, and built-in stdio MCP server (`natmux mcp`).
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![QUIC](https://img.shields.io/badge/QUIC-iroh-purple?style=flat-square)
+![Tauri](https://img.shields.io/badge/Tauri_2-FFC131?style=flat-square&logo=tauri&logoColor=black)
+![H.264](https://img.shields.io/badge/Video-H.264_%2F_Crisp-blue?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-Agent_Ready-brightgreen?style=flat-square)
 
 #### 🌐 [resona-mesh](https://github.com/shed-crypto/resona-mesh)
 *Decentralized P2P audio streaming and mesh network engine with zero-server local autonomy. (Bachelor's Thesis @ KNU)*
